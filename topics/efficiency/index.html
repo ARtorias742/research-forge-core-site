@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Systems &amp; Efficiency · Research Forge — AI</title>
   <meta name="description" content="Machine learning and artificial intelligence research: large language models, generative models, efficient inference and training, multimodal systems, reinforcement learning, retrieval, and evaluation.">
-  <link rel="canonical" href="/">
+  <meta name="color-scheme" content="light dark">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
@@ -17,23 +17,52 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="bar">
-  <div class="w barin">
-    <a class="brand" href="/"><img class="mark" src="/assets/mark.svg" alt="" width="26" height="26"><span>Research Forge — AI</span></a>
-    <nav class="nav" aria-label="Primary">
+<header class="mh">
+  <div class="w">
+    <a class="brand" href="/" aria-label="Research Forge — AI home">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M7.5 21.5l5.4-5.8 4.2 3.7 6.9-8" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="11.4" r="2.4"/></svg>
+      <span>Research Forge — AI</span>
+    </a>
+    <nav class="pn" aria-label="Site">
       <a href="/papers/">Papers</a><a href="/topics/">Topics</a><a href="/radar/">Radar</a><a href="/prototypes/">Prototypes</a><a href="/library/">Library</a><a href="/issues/">Weekly Letter</a><a href="/about/">About</a>
     </nav>
-    <div class="bar-actions">
-      <a class="pill" href="/llms.txt" title="Site index for AI agents">llms.txt</a>
-      <a class="pill" href="/api/v1/index.json" title="JSON API">API</a>
-    </div>
+    <button class="sbtn js-only" id="openSearch" type="button" aria-label="Search (press /)">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Search</span><kbd>/</kbd>
+    </button>
+    <button class="icon js-only" id="themeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
+    </button>
+    <a class="btn pri subtop" href="/llms.txt">For AI</a>
+    <details class="mnu">
+      <summary class="icon" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav aria-label="Menu">
+        <a href="/papers/">Papers</a><a href="/topics/">Topics</a><a href="/radar/">Radar</a><a href="/prototypes/">Prototypes</a><a href="/library/">Library</a><a href="/issues/">Weekly Letter</a><a href="/about/">About</a>
+        <a href="/llms.txt">llms.txt</a><a href="/api/v1/index.json">JSON API</a><a href="/feed.xml">RSS</a>
+      </nav>
+    </details>
   </div>
 </header>
+
+<dialog class="pal" id="searchDialog" aria-label="Search this site">
+  <div class="pal-box">
+    <div class="pal-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search papers, topics, prototypes…" autocomplete="off" aria-label="Search papers, topics and prototypes">
+      <button class="icon" id="closeSearch" type="button" aria-label="Close search">✕</button>
+    </div>
+    <div class="pal-results" id="searchResults"><p class="pal-hint">Type to search the library. Press <kbd>Esc</kbd> to close.</p></div>
+    <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</dialog>
+
 <main id="main">
 
-<section class="mast w tight">
-  <nav class="crumbs"><a href="/">Home</a> / <a href="/topics/">Topics</a> / Systems &amp; Efficiency</nav>
-  <div class="kicker">10 papers</div>
+<section class="mast tight w">
+  <nav class="crumbs"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/topics/">Topics</a><span aria-hidden="true">/</span><span>Systems &amp; Efficiency</span></nav>
+  <p class="kicker"><i></i>efficiency<span>10 papers</span></p>
   <h1>Systems &amp; Efficiency</h1>
   <p class="dek">Training/inference systems, hardware, kernels and scaling.</p>
 </section>
@@ -42,63 +71,103 @@
   <ol class="plist">
     
     <li class="pr">
-      <div class="pr-d"><span class="rank">12</span><span class="dot">·</span><span class="src src-arxiv">arxiv</span><span class="dot">·</span><span>2015-06-08</span><span class="dot">·</span><span>0 citations</span></div>
-      <h3><a href="/papers/1506-02626/">Learning both Weights and Connections for Efficient Neural Networks</a></h3>
-      <p class="dek2">Also, conventional networks fix the architecture before training starts; as a result, training cannot improve the architecture.</p>
+      <div class="pr-d"><span class="rank">12</span><span>2015-06-08</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/papers/1506-02626/">Learning both Weights and Connections for Efficient Neural Networks</a></h3>
+        <p class="dek2">Also, conventional networks fix the architecture before training starts; as a result, training cannot improve the architecture.</p>
+        <div class="pm"><span>Song Han, Jeff Pool, John Tran, William J. Dally</span><a class="topic" href="/topics/vision/">Computer Vision</a></div>
+      </div>
+      <div class="pr-n"><span>0.081</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
     
     <li class="pr">
-      <div class="pr-d"><span class="rank">16</span><span class="dot">·</span><span class="src src-arxiv">arxiv</span><span class="dot">·</span><span>2017-06-12</span><span class="dot">·</span><span>0 citations</span></div>
-      <h3><a href="/papers/1706-03762/">Attention Is All You Need</a></h3>
-      <p class="dek2">Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU.</p>
+      <div class="pr-d"><span class="rank">16</span><span>2017-06-12</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/papers/1706-03762/">Attention Is All You Need</a></h3>
+        <p class="dek2">Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU.</p>
+        <div class="pm"><span>Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, …</span></div>
+      </div>
+      <div class="pr-n"><span>0.070</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
     
     <li class="pr">
-      <div class="pr-d"><span class="rank">15</span><span class="dot">·</span><span class="src src-arxiv">arxiv</span><span class="dot">·</span><span>2020-05-28</span><span class="dot">·</span><span>0 citations</span></div>
-      <h3><a href="/papers/2005-14165/">Language Models are Few-Shot Learners</a></h3>
-      <p class="dek2">Here we show that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even reaching competitiveness with prior state-of-the-art fine-tuning approaches.</p>
+      <div class="pr-d"><span class="rank">15</span><span>2020-05-28</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/papers/2005-14165/">Language Models are Few-Shot Learners</a></h3>
+        <p class="dek2">Here we show that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even reaching competitiveness with prior state-of-the-art fine-tuning approaches.</p>
+        <div class="pm"><span>Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla Dhariwal…</span><a class="topic" href="/topics/llm/">Language Models</a></div>
+      </div>
+      <div class="pr-n"><span>0.071</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
     
     <li class="pr">
-      <div class="pr-d"><span class="rank">2</span><span class="dot">·</span><span class="src src-arxiv">arxiv</span><span class="dot">·</span><span>2021-06-17</span><span class="dot">·</span><span>0 citations</span></div>
-      <h3><a href="/papers/2106-09685/">LoRA: Low-Rank Adaptation of Large Language Models</a></h3>
-      <p class="dek2">Using GPT-3 175B as an example -- deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive.</p>
+      <div class="pr-d"><span class="rank">2</span><span>2021-06-17</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/papers/2106-09685/">LoRA: Low-Rank Adaptation of Large Language Models</a></h3>
+        <p class="dek2">Using GPT-3 175B as an example -- deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive.</p>
+        <div class="pm"><span>Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu W…</span><a class="topic" href="/topics/llm.efficiency/">Efficient LLMs</a></div>
+      </div>
+      <div class="pr-n"><span>0.258</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
     
     <li class="pr">
-      <div class="pr-d"><span class="rank">7</span><span class="dot">·</span><span class="src src-arxiv">arxiv</span><span class="dot">·</span><span>2022-03-29</span><span class="dot">·</span><span>0 citations</span></div>
-      <h3><a href="/papers/2203-15556/">Training Compute-Optimal Large Language Models</a></h3>
-      <p class="dek2">By training over 400 language models ranging from 70 million to over 16 billion parameters on 5 to 500 billion tokens, we find that for compute-optimal training, the model size and the number of training tokens should be scaled e…</p>
+      <div class="pr-d"><span class="rank">7</span><span>2022-03-29</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/papers/2203-15556/">Training Compute-Optimal Large Language Models</a></h3>
+        <p class="dek2">By training over 400 language models ranging from 70 million to over 16 billion parameters on 5 to 500 billion tokens, we find that for compute-optimal training, the model size and the number of training tokens should b…</p>
+        <div class="pm"><span>Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, Eliza …</span><a class="topic" href="/topics/llm/">Language Models</a></div>
+      </div>
+      <div class="pr-n"><span>0.146</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
     
     <li class="pr">
-      <div class="pr-d"><span class="rank">19</span><span class="dot">·</span><span class="src src-arxiv">arxiv</span><span class="dot">·</span><span>2022-05-27</span><span class="dot">·</span><span>0 citations</span></div>
-      <h3><a href="/papers/2205-14135/">FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness</a></h3>
-      <p class="dek2">Approximate attention methods have attempted to address this problem by trading off model quality to reduce the compute complexity, but often do not achieve wall-clock speedup.</p>
+      <div class="pr-d"><span class="rank">19</span><span>2022-05-27</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/papers/2205-14135/">FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness</a></h3>
+        <p class="dek2">Approximate attention methods have attempted to address this problem by trading off model quality to reduce the compute complexity, but often do not achieve wall-clock speedup.</p>
+        <div class="pm"><span>Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré</span><a class="topic" href="/topics/llm.efficiency/">Efficient LLMs</a></div>
+      </div>
+      <div class="pr-n"><span>0.046</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
     
     <li class="pr">
-      <div class="pr-d"><span class="rank">13</span><span class="dot">·</span><span class="src src-arxiv">arxiv</span><span class="dot">·</span><span>2022-08-15</span><span class="dot">·</span><span>0 citations</span></div>
-      <h3><a href="/papers/2208-07339/">LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale</a></h3>
-      <p class="dek2">We develop a procedure for Int8 matrix multiplication for feed-forward and attention projection layers in transformers, which cut the memory needed for inference by half while retaining full precision performance.</p>
+      <div class="pr-d"><span class="rank">13</span><span>2022-08-15</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/papers/2208-07339/">LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale</a></h3>
+        <p class="dek2">We develop a procedure for Int8 matrix multiplication for feed-forward and attention projection layers in transformers, which cut the memory needed for inference by half while retaining full precision performance.</p>
+        <div class="pm"><span>Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer</span><a class="topic" href="/topics/llm.efficiency/">Efficient LLMs</a></div>
+      </div>
+      <div class="pr-n"><span>0.076</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
     
     <li class="pr">
-      <div class="pr-d"><span class="rank">6</span><span class="dot">·</span><span class="src src-arxiv">arxiv</span><span class="dot">·</span><span>2022-10-31</span><span class="dot">·</span><span>0 citations</span></div>
-      <h3><a href="/papers/2210-17323/">GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers</a></h3>
-      <p class="dek2">Specifically, GPTQ can quantize GPT models with 175 billion parameters in approximately four GPU hours, reducing the bitwidth down to 3 or 4 bits per weight, with negligible accuracy degradation relative to the uncompressed basel…</p>
+      <div class="pr-d"><span class="rank">6</span><span>2022-10-31</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/papers/2210-17323/">GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers</a></h3>
+        <p class="dek2">Specifically, GPTQ can quantize GPT models with 175 billion parameters in approximately four GPU hours, reducing the bitwidth down to 3 or 4 bits per weight, with negligible accuracy degradation relative to the uncompre…</p>
+        <div class="pm"><span>Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh</span><a class="topic" href="/topics/llm.efficiency/">Efficient LLMs</a></div>
+      </div>
+      <div class="pr-n"><span>0.158</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
     
     <li class="pr">
-      <div class="pr-d"><span class="rank">17</span><span class="dot">·</span><span class="src src-arxiv">arxiv</span><span class="dot">·</span><span>2023-05-23</span><span class="dot">·</span><span>0 citations</span></div>
-      <h3><a href="/papers/2305-14314/">QLoRA: Efficient Finetuning of Quantized LLMs</a></h3>
-      <p class="dek2">We present QLoRA, an efficient finetuning approach that reduces memory usage enough to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit finetuning task performance.</p>
+      <div class="pr-d"><span class="rank">17</span><span>2023-05-23</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/papers/2305-14314/">QLoRA: Efficient Finetuning of Quantized LLMs</a></h3>
+        <p class="dek2">We present QLoRA, an efficient finetuning approach that reduces memory usage enough to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit finetuning task performance.</p>
+        <div class="pm"><span>Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer</span><a class="topic" href="/topics/llm.efficiency/">Efficient LLMs</a></div>
+      </div>
+      <div class="pr-n"><span>0.064</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
     
     <li class="pr">
-      <div class="pr-d"><span class="rank">5</span><span class="dot">·</span><span class="src src-arxiv">arxiv</span><span class="dot">·</span><span>2023-09-12</span><span class="dot">·</span><span>0 citations</span></div>
-      <h3><a href="/papers/2309-06180/">Efficient Memory Management for Large Language Model Serving with PagedAttention</a></h3>
-      <p class="dek2">On top of it, we build vLLM, an LLM serving system that achieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV cache within and across requests to further reduce memory usage.</p>
+      <div class="pr-d"><span class="rank">5</span><span>2023-09-12</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/papers/2309-06180/">Efficient Memory Management for Large Language Model Serving with PagedAttention</a></h3>
+        <p class="dek2">On top of it, we build vLLM, an LLM serving system that achieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV cache within and across requests to further reduce memory usage.</p>
+        <div class="pm"><span>Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E.…</span><a class="topic" href="/topics/llm.efficiency/">Efficient LLMs</a></div>
+      </div>
+      <div class="pr-n"><span>0.166</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
     
   </ol>
@@ -106,20 +175,29 @@
 </section>
 
 </main>
+
 <footer class="foot">
-  <div class="w footin">
-    <div>
-      <strong>Research Forge — AI</strong>
-      <p>Machine learning and artificial intelligence research: large language models, generative models, efficient inference and training, multimodal systems, reinforcement learning, retrieval, and evaluation.</p>
-      <p class="muted">Week 2025-W03 · 20 papers · 12 topics · 2 prototypes · 5 repos</p>
+  <div class="w">
+    <div class="foot-main">
+      <div>
+        <a class="brand" href="/">
+          <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M7.5 21.5l5.4-5.8 4.2 3.7 6.9-8" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="11.4" r="2.4"/></svg>
+          <span>Research Forge — AI</span>
+        </a>
+        <p>Machine learning and artificial intelligence research: large language models, generative models, efficient inference and training, multimodal systems, reinforcement learning, retrieval, and evaluation.</p>
+        <p class="muted">Week 2025-W03 · 20 papers · 12 topics · 2 prototypes · 5 repos</p>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Browse</h4><a href="/papers/">Papers</a><a href="/topics/">Topics</a><a href="/radar/">Code Radar</a><a href="/prototypes/">Prototypes</a></div>
+        <div><h4>Library</h4><a href="/library/">Datasets &amp; tools</a><a href="/issues/">Weekly Letter</a><a href="/about/">About</a></div>
+        <div><h4>For machines</h4><a href="/llms.txt">llms.txt</a><a href="/llms-full.txt">llms-full.txt</a><a href="/api/v1/index.json">JSON API</a><a href="/feed.xml">RSS</a><a href="/sitemap.xml">Sitemap</a></div>
+      </div>
     </div>
-    <div class="footlinks">
-      <a href="/papers/">Papers</a><a href="/topics/">Topics</a><a href="/radar/">Radar</a>
-      <a href="/prototypes/">Prototypes</a><a href="/library/">Library</a><a href="/issues/">Weekly Letter</a>
-      <a href="/llms.txt">llms.txt</a><a href="/api/v1/index.json">API</a><a href="/feed.xml">RSS</a>
+    <div class="fineprint">
+      <span>Metadata and abstracts only; originals are linked and no PDFs are redistributed. Summaries are original pipeline wording. Every page has a Markdown twin: append <code>index.md</code> to any route.</span>
+      <span>Generated by research-forge · config-driven · deterministic mock LLM · $0</span>
     </div>
   </div>
-  <div class="w fineprint">Metadata and abstracts are stored with links to originals; no PDFs are redistributed. Summaries are original pipeline wording. Generated by research-forge.</div>
 </footer>
 <script src="/assets/site.js" defer></script>
 </body>

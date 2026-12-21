@@ -55,8 +55,8 @@ Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be meas
 - Paper id: 2010.11929
 - URL: https://arxiv.org/abs/2010.11929v2
 - Version/date: 2021-06-03
-- Report date: 2026-12-21T07:00:37.920448+00:00
-- Prototype commit: c3e9912
+- Report date: 2026-12-21T08:51:59.876358+00:00
+- Prototype commit: d9a9b60
 - Generator: research-forge-reproduction/1.0
 - Report JSON: reproduction_report.json (report_version 1.0)
 
@@ -102,7 +102,7 @@ No figure is generated for a claim with no measured value.
 - Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4
 - Hardware: x86_64; CPUs=2
 - Seeds: [0]
-- Total runtime: 0.354 s; approximate cost: $0.00
+- Total runtime: 0.382 s; approximate cost: $0.00
 
 ## 9. How to Reproduce
 
@@ -128,7 +128,7 @@ Commands were verified by execution.
 ## 12. Provenance & Audit Trail
 
 - prototype_path=prototypes/2010-11929
-- code_commit=c3e9912
+- code_commit=d9a9b60
 - generated_by=research-forge reproduction auditor
 - llm_provider=mock (no cost)
 - Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.
