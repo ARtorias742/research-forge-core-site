@@ -1,22 +1,22 @@
 # Papers — AI Research
 
-- [Llama 2: Open Foundation and Fine-Tuned Chat Models](/papers/2307-09288/index.md) — 2023-07-18 · 19579 citations · score 0.336 · Language Models
-- [LoRA: Low-Rank Adaptation of Large Language Models](/papers/2106-09685/index.md) — 2021-06-17 · 0 citations · score 0.258 · Efficient LLMs
-- [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](/papers/2010-11929/index.md) — 2020-10-22 · 0 citations · score 0.211 · Computer Vision
-- [Denoising Diffusion Probabilistic Models](/papers/2006-11239/index.md) — 2020-06-19 · 0 citations · score 0.207 · Generative Models
-- [Efficient Memory Management for Large Language Model Serving with PagedAttention](/papers/2309-06180/index.md) — 2023-09-12 · 0 citations · score 0.166 · Efficient LLMs
-- [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](/papers/2210-17323/index.md) — 2022-10-31 · 0 citations · score 0.158 · Efficient LLMs
-- [Training Compute-Optimal Large Language Models](/papers/2203-15556/index.md) — 2022-03-29 · 0 citations · score 0.146 · Language Models
-- [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](/papers/2201-11903/index.md) — 2022-01-28 · 0 citations · score 0.121 · Language Models
-- [GPT-4 Technical Report](/papers/2303-08774/index.md) — 2023-03-15 · 0 citations · score 0.095 · Multimodal
-- [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](/papers/1810-04805/index.md) — 2018-10-11 · 0 citations · score 0.088 · Efficient LLMs
-- [Distilling the Knowledge in a Neural Network](/papers/1503-02531/index.md) — 2015-03-09 · 0 citations · score 0.088 · Retrieval & RAG
-- [Learning both Weights and Connections for Efficient Neural Networks](/papers/1506-02626/index.md) — 2015-06-08 · 0 citations · score 0.081 · Computer Vision
-- [LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale](/papers/2208-07339/index.md) — 2022-08-15 · 0 citations · score 0.076 · Efficient LLMs
-- [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](/papers/2005-11401/index.md) — 2020-05-22 · 0 citations · score 0.072 · Retrieval & RAG
-- [Language Models are Few-Shot Learners](/papers/2005-14165/index.md) — 2020-05-28 · 0 citations · score 0.071 · Language Models
-- [Attention Is All You Need](/papers/1706-03762/index.md) — 2017-06-12 · 0 citations · score 0.070 · Systems & Efficiency
-- [QLoRA: Efficient Finetuning of Quantized LLMs](/papers/2305-14314/index.md) — 2023-05-23 · 0 citations · score 0.064 · Efficient LLMs
-- [Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer](/papers/1910-10683/index.md) — 2019-10-23 · 0 citations · score 0.062 · Reinforcement Learning
-- [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](/papers/2205-14135/index.md) — 2022-05-27 · 0 citations · score 0.046 · Efficient LLMs
-- [LLaMA: Open and Efficient Foundation Language Models](/papers/2302-13971/index.md) — 2023-02-27 · 0 citations · score 0.045 · Language Models
+- [Llama 2: Open Foundation and Fine-Tuned Chat Models](/research-forge-core-site/papers/2307-09288/index.md) — 2023-07-18 · 19579 citations · score 0.336 · Language Models
+- [LoRA: Low-Rank Adaptation of Large Language Models](/research-forge-core-site/papers/2106-09685/index.md) — 2021-06-17 · 0 citations · score 0.258 · Efficient LLMs
+- [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](/research-forge-core-site/papers/2010-11929/index.md) — 2020-10-22 · 0 citations · score 0.211 · Computer Vision
+- [Denoising Diffusion Probabilistic Models](/research-forge-core-site/papers/2006-11239/index.md) — 2020-06-19 · 0 citations · score 0.207 · Generative Models
+- [Efficient Memory Management for Large Language Model Serving with PagedAttention](/research-forge-core-site/papers/2309-06180/index.md) — 2023-09-12 · 0 citations · score 0.166 · Efficient LLMs
+- [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](/research-forge-core-site/papers/2210-17323/index.md) — 2022-10-31 · 0 citations · score 0.158 · Efficient LLMs
+- [Training Compute-Optimal Large Language Models](/research-forge-core-site/papers/2203-15556/index.md) — 2022-03-29 · 0 citations · score 0.146 · Language Models
+- [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](/research-forge-core-site/papers/2201-11903/index.md) — 2022-01-28 · 0 citations · score 0.121 · Language Models
+- [GPT-4 Technical Report](/research-forge-core-site/papers/2303-08774/index.md) — 2023-03-15 · 0 citations · score 0.095 · Multimodal
+- [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](/research-forge-core-site/papers/1810-04805/index.md) — 2018-10-11 · 0 citations · score 0.088 · Efficient LLMs
+- [Distilling the Knowledge in a Neural Network](/research-forge-core-site/papers/1503-02531/index.md) — 2015-03-09 · 0 citations · score 0.088 · Retrieval & RAG
+- [Learning both Weights and Connections for Efficient Neural Networks](/research-forge-core-site/papers/1506-02626/index.md) — 2015-06-08 · 0 citations · score 0.081 · Computer Vision
+- [LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale](/research-forge-core-site/papers/2208-07339/index.md) — 2022-08-15 · 0 citations · score 0.076 · Efficient LLMs
+- [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](/research-forge-core-site/papers/2005-11401/index.md) — 2020-05-22 · 0 citations · score 0.072 · Retrieval & RAG
+- [Language Models are Few-Shot Learners](/research-forge-core-site/papers/2005-14165/index.md) — 2020-05-28 · 0 citations · score 0.071 · Language Models
+- [Attention Is All You Need](/research-forge-core-site/papers/1706-03762/index.md) — 2017-06-12 · 0 citations · score 0.070 · Systems & Efficiency
+- [QLoRA: Efficient Finetuning of Quantized LLMs](/research-forge-core-site/papers/2305-14314/index.md) — 2023-05-23 · 0 citations · score 0.064 · Efficient LLMs
+- [Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer](/research-forge-core-site/papers/1910-10683/index.md) — 2019-10-23 · 0 citations · score 0.062 · Reinforcement Learning
+- [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](/research-forge-core-site/papers/2205-14135/index.md) — 2022-05-27 · 0 citations · score 0.046 · Efficient LLMs
+- [LLaMA: Open and Efficient Foundation Language Models](/research-forge-core-site/papers/2302-13971/index.md) — 2023-02-27 · 0 citations · score 0.045 · Language Models

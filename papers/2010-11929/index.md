@@ -40,5 +40,5 @@ While the Transformer architecture has become the de-facto standard for natural 
 ## Prototype
 
 - Status: **not_attempted** · Template: `generic_scaffold`
-- [Prototype page](/prototypes/2010-11929/index.md)
-- [REPRODUCTION_REPORT.md](/prototypes/2010-11929/index.md#reproduction-report)
+- [Prototype page](/research-forge-core-site/prototypes/2010-11929/index.md)
+- [REPRODUCTION_REPORT.md](/research-forge-core-site/prototypes/2010-11929/index.md#reproduction-report)

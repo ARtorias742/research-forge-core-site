@@ -4,7 +4,7 @@
     {
       "id": "2307.09288",
       "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
-      "url": "/papers/2307-09288/",
+      "url": "/research-forge-core-site/papers/2307-09288/",
       "topics": [
         "llm",
         "evaluation",
@@ -17,7 +17,7 @@
     {
       "id": "2106.09685",
       "title": "LoRA: Low-Rank Adaptation of Large Language Models",
-      "url": "/papers/2106-09685/",
+      "url": "/research-forge-core-site/papers/2106-09685/",
       "topics": [
         "llm.efficiency",
         "llm",
@@ -31,7 +31,7 @@
     {
       "id": "2010.11929",
       "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
-      "url": "/papers/2010-11929/",
+      "url": "/research-forge-core-site/papers/2010-11929/",
       "topics": [
         "vision",
         "evaluation"
@@ -43,7 +43,7 @@
     {
       "id": "2006.11239",
       "title": "Denoising Diffusion Probabilistic Models",
-      "url": "/papers/2006-11239/",
+      "url": "/research-forge-core-site/papers/2006-11239/",
       "topics": [
         "generative",
         "theory",
@@ -57,7 +57,7 @@
     {
       "id": "2309.06180",
       "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
-      "url": "/papers/2309-06180/",
+      "url": "/research-forge-core-site/papers/2309-06180/",
       "topics": [
         "llm.efficiency",
         "llm",
@@ -71,7 +71,7 @@
     {
       "id": "2210.17323",
       "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
-      "url": "/papers/2210-17323/",
+      "url": "/research-forge-core-site/papers/2210-17323/",
       "topics": [
         "llm.efficiency",
         "efficiency",
@@ -85,7 +85,7 @@
     {
       "id": "2203.15556",
       "title": "Training Compute-Optimal Large Language Models",
-      "url": "/papers/2203-15556/",
+      "url": "/research-forge-core-site/papers/2203-15556/",
       "topics": [
         "llm",
         "evaluation",
@@ -99,7 +99,7 @@
     {
       "id": "2201.11903",
       "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
-      "url": "/papers/2201-11903/",
+      "url": "/research-forge-core-site/papers/2201-11903/",
       "topics": [
         "llm",
         "llm.reasoning",
@@ -112,7 +112,7 @@
     {
       "id": "2303.08774",
       "title": "GPT-4 Technical Report",
-      "url": "/papers/2303-08774/",
+      "url": "/research-forge-core-site/papers/2303-08774/",
       "topics": [
         "multimodal",
         "theory",
@@ -126,7 +126,7 @@
     {
       "id": "1810.04805",
       "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
-      "url": "/papers/1810-04805/",
+      "url": "/research-forge-core-site/papers/1810-04805/",
       "topics": [
         "llm.efficiency",
         "evaluation"
@@ -138,7 +138,7 @@
     {
       "id": "1503.02531",
       "title": "Distilling the Knowledge in a Neural Network",
-      "url": "/papers/1503-02531/",
+      "url": "/research-forge-core-site/papers/1503-02531/",
       "topics": [
         "retrieval",
         "llm.efficiency"
@@ -150,7 +150,7 @@
     {
       "id": "1506.02626",
       "title": "Learning both Weights and Connections for Efficient Neural Networks",
-      "url": "/papers/1506-02626/",
+      "url": "/research-forge-core-site/papers/1506-02626/",
       "topics": [
         "vision",
         "llm.efficiency",
@@ -164,7 +164,7 @@
     {
       "id": "2208.07339",
       "title": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
-      "url": "/papers/2208-07339/",
+      "url": "/research-forge-core-site/papers/2208-07339/",
       "topics": [
         "llm.efficiency",
         "llm",
@@ -178,7 +178,7 @@
     {
       "id": "2005.11401",
       "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
-      "url": "/papers/2005-11401/",
+      "url": "/research-forge-core-site/papers/2005-11401/",
       "topics": [
         "retrieval",
         "llm",
@@ -192,7 +192,7 @@
     {
       "id": "2005.14165",
       "title": "Language Models are Few-Shot Learners",
-      "url": "/papers/2005-14165/",
+      "url": "/research-forge-core-site/papers/2005-14165/",
       "topics": [
         "llm",
         "evaluation",
@@ -206,7 +206,7 @@
     {
       "id": "1706.03762",
       "title": "Attention Is All You Need",
-      "url": "/papers/1706-03762/",
+      "url": "/research-forge-core-site/papers/1706-03762/",
       "topics": [
         "efficiency",
         "vision"
@@ -218,7 +218,7 @@
     {
       "id": "2305.14314",
       "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
-      "url": "/papers/2305-14314/",
+      "url": "/research-forge-core-site/papers/2305-14314/",
       "topics": [
         "llm.efficiency",
         "evaluation",
@@ -232,7 +232,7 @@
     {
       "id": "1910.10683",
       "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
-      "url": "/papers/1910-10683/",
+      "url": "/research-forge-core-site/papers/1910-10683/",
       "topics": [
         "rl",
         "evaluation",
@@ -246,7 +246,7 @@
     {
       "id": "2205.14135",
       "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
-      "url": "/papers/2205-14135/",
+      "url": "/research-forge-core-site/papers/2205-14135/",
       "topics": [
         "llm.efficiency",
         "efficiency"
@@ -258,7 +258,7 @@
     {
       "id": "2302.13971",
       "title": "LLaMA: Open and Efficient Foundation Language Models",
-      "url": "/papers/2302-13971/",
+      "url": "/research-forge-core-site/papers/2302-13971/",
       "topics": [
         "llm",
         "evaluation"
@@ -272,75 +272,75 @@
     {
       "id": "llm",
       "name": "Language Models",
-      "url": "/topics/llm/"
+      "url": "/research-forge-core-site/topics/llm/"
     },
     {
       "id": "llm.efficiency",
       "name": "Efficient LLMs",
-      "url": "/topics/llm.efficiency/"
+      "url": "/research-forge-core-site/topics/llm.efficiency/"
     },
     {
       "id": "llm.reasoning",
       "name": "Reasoning & Agents",
-      "url": "/topics/llm.reasoning/"
+      "url": "/research-forge-core-site/topics/llm.reasoning/"
     },
     {
       "id": "llm.alignment",
       "name": "Alignment & Safety",
-      "url": "/topics/llm.alignment/"
+      "url": "/research-forge-core-site/topics/llm.alignment/"
     },
     {
       "id": "generative",
       "name": "Generative Models",
-      "url": "/topics/generative/"
+      "url": "/research-forge-core-site/topics/generative/"
     },
     {
       "id": "vision",
       "name": "Computer Vision",
-      "url": "/topics/vision/"
+      "url": "/research-forge-core-site/topics/vision/"
     },
     {
       "id": "multimodal",
       "name": "Multimodal",
-      "url": "/topics/multimodal/"
+      "url": "/research-forge-core-site/topics/multimodal/"
     },
     {
       "id": "rl",
       "name": "Reinforcement Learning",
-      "url": "/topics/rl/"
+      "url": "/research-forge-core-site/topics/rl/"
     },
     {
       "id": "retrieval",
       "name": "Retrieval & RAG",
-      "url": "/topics/retrieval/"
+      "url": "/research-forge-core-site/topics/retrieval/"
     },
     {
       "id": "efficiency",
       "name": "Systems & Efficiency",
-      "url": "/topics/efficiency/"
+      "url": "/research-forge-core-site/topics/efficiency/"
     },
     {
       "id": "evaluation",
       "name": "Evaluation & Benchmarks",
-      "url": "/topics/evaluation/"
+      "url": "/research-forge-core-site/topics/evaluation/"
     },
     {
       "id": "theory",
       "name": "Theory",
-      "url": "/topics/theory/"
+      "url": "/research-forge-core-site/topics/theory/"
     }
   ],
   "prototypes": [
     {
       "slug": "2106-09685",
       "title": "LoRA: Low-Rank Adaptation of Large Language Models",
-      "url": "/prototypes/2106-09685/",
+      "url": "/research-forge-core-site/prototypes/2106-09685/",
       "status": "not_attempted"
     },
     {
       "slug": "2010-11929",
       "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
-      "url": "/prototypes/2010-11929/",
+      "url": "/research-forge-core-site/prototypes/2010-11929/",
       "status": "not_attempted"
     }
   ]

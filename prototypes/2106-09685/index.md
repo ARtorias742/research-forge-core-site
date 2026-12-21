@@ -1,6 +1,6 @@
 # Prototype: LoRA: Low-Rank Adaptation of Large Language Models
 
-- Paper: [paper page](/papers/2106-09685/index.md)
+- Paper: [paper page](/research-forge-core-site/papers/2106-09685/index.md)
 - Template: `generic_scaffold`
 - Reproduction status: **not_attempted**
 - Difficulty: 2/5 · Application potential: 5/5
@@ -55,8 +55,8 @@ Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be meas
 - Paper id: 2106.09685
 - URL: https://arxiv.org/abs/2106.09685v2
 - Version/date: 2021-10-16
-- Report date: 2026-12-21T08:51:59.471546+00:00
-- Prototype commit: d9a9b60
+- Report date: 2026-12-21T09:02:22.058412+00:00
+- Prototype commit: fec3fbb
 - Generator: research-forge-reproduction/1.0
 - Report JSON: reproduction_report.json (report_version 1.0)
 
@@ -106,7 +106,7 @@ No figure is generated for a claim with no measured value.
 - Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4
 - Hardware: x86_64; CPUs=2
 - Seeds: [0]
-- Total runtime: 0.329 s; approximate cost: $0.00
+- Total runtime: 0.346 s; approximate cost: $0.00
 
 ## 9. How to Reproduce
 
@@ -132,7 +132,7 @@ Commands were verified by execution.
 ## 12. Provenance & Audit Trail
 
 - prototype_path=prototypes/2106-09685
-- code_commit=d9a9b60
+- code_commit=fec3fbb
 - generated_by=research-forge reproduction auditor
 - llm_provider=mock (no cost)
 - Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.

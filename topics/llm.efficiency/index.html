@@ -9,22 +9,23 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
-  <link rel="stylesheet" href="/assets/site.css">
-  <link rel="describedby" href="/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
-  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/feed.xml">
-  <link rel="alternate" type="text/markdown" href="/topics/llm.efficiency/index.md" title="This page as Markdown">
-  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <meta name="rf-base" content="/research-forge-core-site">
+  <link rel="stylesheet" href="/research-forge-core-site/assets/site.css">
+  <link rel="describedby" href="/research-forge-core-site/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
+  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/research-forge-core-site/feed.xml">
+  <link rel="alternate" type="text/markdown" href="/research-forge-core-site/topics/llm.efficiency/index.md" title="This page as Markdown">
+  <link rel="icon" href="/research-forge-core-site/assets/mark.svg" type="image/svg+xml">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="mh">
   <div class="w">
-    <a class="brand" href="/" aria-label="Research Forge — AI home">
+    <a class="brand" href="/research-forge-core-site/" aria-label="Research Forge — AI home">
       <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M7.5 21.5l5.4-5.8 4.2 3.7 6.9-8" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="11.4" r="2.4"/></svg>
       <span>Research Forge — AI</span>
     </a>
     <nav class="pn" aria-label="Site">
-      <a href="/papers/">Papers</a><a href="/topics/">Topics</a><a href="/radar/">Radar</a><a href="/prototypes/">Prototypes</a><a href="/library/">Library</a><a href="/issues/">Weekly Letter</a><a href="/about/">About</a>
+      <a href="/research-forge-core-site/papers/">Papers</a><a href="/research-forge-core-site/topics/">Topics</a><a href="/research-forge-core-site/radar/">Radar</a><a href="/research-forge-core-site/prototypes/">Prototypes</a><a href="/research-forge-core-site/library/">Library</a><a href="/research-forge-core-site/issues/">Weekly Letter</a><a href="/research-forge-core-site/about/">About</a>
     </nav>
     <button class="sbtn js-only" id="openSearch" type="button" aria-label="Search (press /)">
       <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
@@ -33,14 +34,14 @@
     <button class="icon js-only" id="themeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
     </button>
-    <a class="btn pri subtop" href="/llms.txt">For AI</a>
+    <a class="btn pri subtop" href="/research-forge-core-site/llms.txt">For AI</a>
     <details class="mnu">
       <summary class="icon" aria-label="Menu">
         <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </summary>
       <nav aria-label="Menu">
-        <a href="/papers/">Papers</a><a href="/topics/">Topics</a><a href="/radar/">Radar</a><a href="/prototypes/">Prototypes</a><a href="/library/">Library</a><a href="/issues/">Weekly Letter</a><a href="/about/">About</a>
-        <a href="/llms.txt">llms.txt</a><a href="/api/v1/index.json">JSON API</a><a href="/feed.xml">RSS</a>
+        <a href="/research-forge-core-site/papers/">Papers</a><a href="/research-forge-core-site/topics/">Topics</a><a href="/research-forge-core-site/radar/">Radar</a><a href="/research-forge-core-site/prototypes/">Prototypes</a><a href="/research-forge-core-site/library/">Library</a><a href="/research-forge-core-site/issues/">Weekly Letter</a><a href="/research-forge-core-site/about/">About</a>
+        <a href="/research-forge-core-site/llms.txt">llms.txt</a><a href="/research-forge-core-site/api/v1/index.json">JSON API</a><a href="/research-forge-core-site/feed.xml">RSS</a>
       </nav>
     </details>
   </div>
@@ -61,7 +62,7 @@
 <main id="main">
 
 <section class="mast tight w">
-  <nav class="crumbs"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/topics/">Topics</a><span aria-hidden="true">/</span><span>Efficient LLMs</span></nav>
+  <nav class="crumbs"><a href="/research-forge-core-site/">Home</a><span aria-hidden="true">/</span><a href="/research-forge-core-site/topics/">Topics</a><span aria-hidden="true">/</span><span>Efficient LLMs</span></nav>
   <p class="kicker"><i></i>llm.efficiency<span>13 papers</span></p>
   <h1>Efficient LLMs</h1>
   <p class="dek">Quantization, pruning, distillation, low-rank adaptation and serving.</p>
@@ -73,9 +74,9 @@
     <li class="pr">
       <div class="pr-d"><span class="rank">11</span><span>2015-03-09</span><span class="src src-arxiv">arxiv</span></div>
       <div>
-        <h3><a href="/papers/1503-02531/">Distilling the Knowledge in a Neural Network</a></h3>
+        <h3><a href="/research-forge-core-site/papers/1503-02531/">Distilling the Knowledge in a Neural Network</a></h3>
         <p class="dek2">A very simple way to improve the performance of almost any machine learning algorithm is to train many different models on the same data and then to average their predictions.</p>
-        <div class="pm"><span>Geoffrey Hinton, Oriol Vinyals, Jeff Dean</span><a class="topic" href="/topics/retrieval/">Retrieval &amp; RAG</a></div>
+        <div class="pm"><span>Geoffrey Hinton, Oriol Vinyals, Jeff Dean</span><a class="topic" href="/research-forge-core-site/topics/retrieval/">Retrieval &amp; RAG</a></div>
       </div>
       <div class="pr-n"><span>0.088</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
@@ -83,9 +84,9 @@
     <li class="pr">
       <div class="pr-d"><span class="rank">12</span><span>2015-06-08</span><span class="src src-arxiv">arxiv</span></div>
       <div>
-        <h3><a href="/papers/1506-02626/">Learning both Weights and Connections for Efficient Neural Networks</a></h3>
+        <h3><a href="/research-forge-core-site/papers/1506-02626/">Learning both Weights and Connections for Efficient Neural Networks</a></h3>
         <p class="dek2">Also, conventional networks fix the architecture before training starts; as a result, training cannot improve the architecture.</p>
-        <div class="pm"><span>Song Han, Jeff Pool, John Tran, William J. Dally</span><a class="topic" href="/topics/vision/">Computer Vision</a></div>
+        <div class="pm"><span>Song Han, Jeff Pool, John Tran, William J. Dally</span><a class="topic" href="/research-forge-core-site/topics/vision/">Computer Vision</a></div>
       </div>
       <div class="pr-n"><span>0.081</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
@@ -93,7 +94,7 @@
     <li class="pr">
       <div class="pr-d"><span class="rank">10</span><span>2018-10-11</span><span class="src src-arxiv">arxiv</span></div>
       <div>
-        <h3><a href="/papers/1810-04805/">BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</a></h3>
+        <h3><a href="/research-forge-core-site/papers/1810-04805/">BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</a></h3>
         <p class="dek2">It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), S…</p>
         <div class="pm"><span>Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova</span></div>
       </div>
@@ -103,9 +104,9 @@
     <li class="pr">
       <div class="pr-d"><span class="rank">18</span><span>2019-10-23</span><span class="src src-arxiv">arxiv</span></div>
       <div>
-        <h3><a href="/papers/1910-10683/">Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer</a></h3>
+        <h3><a href="/research-forge-core-site/papers/1910-10683/">Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer</a></h3>
         <p class="dek2">By combining the insights from our exploration with scale and our new ``Colossal Clean Crawled Corpus&#39;&#39;, we achieve state-of-the-art results on many benchmarks covering summarization, question answering, text classifica…</p>
-        <div class="pm"><span>Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Y…</span><a class="topic" href="/topics/rl/">Reinforcement Learning</a></div>
+        <div class="pm"><span>Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Y…</span><a class="topic" href="/research-forge-core-site/topics/rl/">Reinforcement Learning</a></div>
       </div>
       <div class="pr-n"><span>0.062</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
@@ -113,9 +114,9 @@
     <li class="pr">
       <div class="pr-d"><span class="rank">14</span><span>2020-05-22</span><span class="src src-arxiv">arxiv</span></div>
       <div>
-        <h3><a href="/papers/2005-11401/">Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks</a></h3>
+        <h3><a href="/research-forge-core-site/papers/2005-11401/">Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks</a></h3>
         <p class="dek2">Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks.</p>
-        <div class="pm"><span>Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman G…</span><a class="topic" href="/topics/retrieval/">Retrieval &amp; RAG</a></div>
+        <div class="pm"><span>Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman G…</span><a class="topic" href="/research-forge-core-site/topics/retrieval/">Retrieval &amp; RAG</a></div>
       </div>
       <div class="pr-n"><span>0.072</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
@@ -123,9 +124,9 @@
     <li class="pr">
       <div class="pr-d"><span class="rank">4</span><span>2020-06-19</span><span class="src src-arxiv">arxiv</span></div>
       <div>
-        <h3><a href="/papers/2006-11239/">Denoising Diffusion Probabilistic Models</a></h3>
+        <h3><a href="/research-forge-core-site/papers/2006-11239/">Denoising Diffusion Probabilistic Models</a></h3>
         <p class="dek2">On the unconditional CIFAR10 dataset, we obtain an Inception score of 9.46 and a state-of-the-art FID score of 3.17.</p>
-        <div class="pm"><span>Jonathan Ho, Ajay Jain, Pieter Abbeel</span><a class="topic" href="/topics/generative/">Generative Models</a></div>
+        <div class="pm"><span>Jonathan Ho, Ajay Jain, Pieter Abbeel</span><a class="topic" href="/research-forge-core-site/topics/generative/">Generative Models</a></div>
       </div>
       <div class="pr-n"><span>0.207</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
@@ -133,7 +134,7 @@
     <li class="pr">
       <div class="pr-d"><span class="rank">2</span><span>2021-06-17</span><span class="src src-arxiv">arxiv</span></div>
       <div>
-        <h3><a href="/papers/2106-09685/">LoRA: Low-Rank Adaptation of Large Language Models</a></h3>
+        <h3><a href="/research-forge-core-site/papers/2106-09685/">LoRA: Low-Rank Adaptation of Large Language Models</a></h3>
         <p class="dek2">Using GPT-3 175B as an example -- deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive.</p>
         <div class="pm"><span>Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu W…</span></div>
       </div>
@@ -143,9 +144,9 @@
     <li class="pr">
       <div class="pr-d"><span class="rank">7</span><span>2022-03-29</span><span class="src src-arxiv">arxiv</span></div>
       <div>
-        <h3><a href="/papers/2203-15556/">Training Compute-Optimal Large Language Models</a></h3>
+        <h3><a href="/research-forge-core-site/papers/2203-15556/">Training Compute-Optimal Large Language Models</a></h3>
         <p class="dek2">By training over 400 language models ranging from 70 million to over 16 billion parameters on 5 to 500 billion tokens, we find that for compute-optimal training, the model size and the number of training tokens should b…</p>
-        <div class="pm"><span>Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, Eliza …</span><a class="topic" href="/topics/llm/">Language Models</a></div>
+        <div class="pm"><span>Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, Eliza …</span><a class="topic" href="/research-forge-core-site/topics/llm/">Language Models</a></div>
       </div>
       <div class="pr-n"><span>0.146</span><small>score</small><span class="cites">0 cites</span></div>
     </li>
@@ -153,7 +154,7 @@
     <li class="pr">
       <div class="pr-d"><span class="rank">19</span><span>2022-05-27</span><span class="src src-arxiv">arxiv</span></div>
       <div>
-        <h3><a href="/papers/2205-14135/">FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness</a></h3>
+        <h3><a href="/research-forge-core-site/papers/2205-14135/">FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness</a></h3>
         <p class="dek2">Approximate attention methods have attempted to address this problem by trading off model quality to reduce the compute complexity, but often do not achieve wall-clock speedup.</p>
         <div class="pm"><span>Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré</span></div>
       </div>
@@ -163,7 +164,7 @@
     <li class="pr">
       <div class="pr-d"><span class="rank">13</span><span>2022-08-15</span><span class="src src-arxiv">arxiv</span></div>
       <div>
-        <h3><a href="/papers/2208-07339/">LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale</a></h3>
+        <h3><a href="/research-forge-core-site/papers/2208-07339/">LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale</a></h3>
         <p class="dek2">We develop a procedure for Int8 matrix multiplication for feed-forward and attention projection layers in transformers, which cut the memory needed for inference by half while retaining full precision performance.</p>
         <div class="pm"><span>Tim Dettmers, Mike Lewis, Younes Belkada, Luke Zettlemoyer</span></div>
       </div>
@@ -173,7 +174,7 @@
     <li class="pr">
       <div class="pr-d"><span class="rank">6</span><span>2022-10-31</span><span class="src src-arxiv">arxiv</span></div>
       <div>
-        <h3><a href="/papers/2210-17323/">GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers</a></h3>
+        <h3><a href="/research-forge-core-site/papers/2210-17323/">GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers</a></h3>
         <p class="dek2">Specifically, GPTQ can quantize GPT models with 175 billion parameters in approximately four GPU hours, reducing the bitwidth down to 3 or 4 bits per weight, with negligible accuracy degradation relative to the uncompre…</p>
         <div class="pm"><span>Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh</span></div>
       </div>
@@ -183,7 +184,7 @@
     <li class="pr">
       <div class="pr-d"><span class="rank">17</span><span>2023-05-23</span><span class="src src-arxiv">arxiv</span></div>
       <div>
-        <h3><a href="/papers/2305-14314/">QLoRA: Efficient Finetuning of Quantized LLMs</a></h3>
+        <h3><a href="/research-forge-core-site/papers/2305-14314/">QLoRA: Efficient Finetuning of Quantized LLMs</a></h3>
         <p class="dek2">We present QLoRA, an efficient finetuning approach that reduces memory usage enough to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit finetuning task performance.</p>
         <div class="pm"><span>Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer</span></div>
       </div>
@@ -193,7 +194,7 @@
     <li class="pr">
       <div class="pr-d"><span class="rank">5</span><span>2023-09-12</span><span class="src src-arxiv">arxiv</span></div>
       <div>
-        <h3><a href="/papers/2309-06180/">Efficient Memory Management for Large Language Model Serving with PagedAttention</a></h3>
+        <h3><a href="/research-forge-core-site/papers/2309-06180/">Efficient Memory Management for Large Language Model Serving with PagedAttention</a></h3>
         <p class="dek2">On top of it, we build vLLM, an LLM serving system that achieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV cache within and across requests to further reduce memory usage.</p>
         <div class="pm"><span>Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E.…</span></div>
       </div>
@@ -210,7 +211,7 @@
   <div class="w">
     <div class="foot-main">
       <div>
-        <a class="brand" href="/">
+        <a class="brand" href="/research-forge-core-site/">
           <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M7.5 21.5l5.4-5.8 4.2 3.7 6.9-8" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="11.4" r="2.4"/></svg>
           <span>Research Forge — AI</span>
         </a>
@@ -218,9 +219,9 @@
         <p class="muted">Week 2025-W03 · 20 papers · 12 topics · 2 prototypes · 5 repos</p>
       </div>
       <div class="foot-cols">
-        <div><h4>Browse</h4><a href="/papers/">Papers</a><a href="/topics/">Topics</a><a href="/radar/">Code Radar</a><a href="/prototypes/">Prototypes</a></div>
-        <div><h4>Library</h4><a href="/library/">Datasets &amp; tools</a><a href="/issues/">Weekly Letter</a><a href="/about/">About</a></div>
-        <div><h4>For machines</h4><a href="/llms.txt">llms.txt</a><a href="/llms-full.txt">llms-full.txt</a><a href="/api/v1/index.json">JSON API</a><a href="/feed.xml">RSS</a><a href="/sitemap.xml">Sitemap</a></div>
+        <div><h4>Browse</h4><a href="/research-forge-core-site/papers/">Papers</a><a href="/research-forge-core-site/topics/">Topics</a><a href="/research-forge-core-site/radar/">Code Radar</a><a href="/research-forge-core-site/prototypes/">Prototypes</a></div>
+        <div><h4>Library</h4><a href="/research-forge-core-site/library/">Datasets &amp; tools</a><a href="/research-forge-core-site/issues/">Weekly Letter</a><a href="/research-forge-core-site/about/">About</a></div>
+        <div><h4>For machines</h4><a href="/research-forge-core-site/llms.txt">llms.txt</a><a href="/research-forge-core-site/llms-full.txt">llms-full.txt</a><a href="/research-forge-core-site/api/v1/index.json">JSON API</a><a href="/research-forge-core-site/feed.xml">RSS</a><a href="/research-forge-core-site/sitemap.xml">Sitemap</a></div>
       </div>
     </div>
     <div class="fineprint">
@@ -229,6 +230,6 @@
     </div>
   </div>
 </footer>
-<script src="/assets/site.js" defer></script>
+<script src="/research-forge-core-site/assets/site.js" defer></script>
 </body>
 </html>

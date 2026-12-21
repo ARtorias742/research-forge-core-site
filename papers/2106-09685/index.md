@@ -44,5 +44,5 @@ An important paradigm of natural language processing consists of large-scale pre
 ## Prototype
 
 - Status: **not_attempted** · Template: `generic_scaffold`
-- [Prototype page](/prototypes/2106-09685/index.md)
-- [REPRODUCTION_REPORT.md](/prototypes/2106-09685/index.md#reproduction-report)
+- [Prototype page](/research-forge-core-site/prototypes/2106-09685/index.md)
+- [REPRODUCTION_REPORT.md](/research-forge-core-site/prototypes/2106-09685/index.md#reproduction-report)

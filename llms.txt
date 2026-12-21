@@ -2,58 +2,58 @@
 
 > Machine learning and artificial intelligence research: large language models, generative models, efficient inference and training, multimodal systems, reinforcement learning, retrieval, and evaluation.
 
-Weekly screened research for the AI Research domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/api/v1/index.json`.
+Weekly screened research for the AI Research domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-core-site/api/v1/index.json`.
 
 Counts: 20 papers, 12 topics, 2 prototypes, 5 repositories, 1 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2025-W03](/issues/2025-W03/index.md): Weekly Letter 2025-W03: 20 papers ranked. Top picks: #1 Llama 2: Open Foundation and Fine-Tuned Chat Models; #2 LoRA: Low-Rank Adaptation of Large Language Models; #3 An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale. Active topics: evaluation (14), llm.efficiency (13), llm (11), efficiency (10), vision (4).
+- [Weekly Letter — 2025-W03](/research-forge-core-site/issues/2025-W03/index.md): Weekly Letter 2025-W03: 20 papers ranked. Top picks: #1 Llama 2: Open Foundation and Fine-Tuned Chat Models; #2 LoRA: Low-Rank Adaptation of Large Language Models; #3 An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale. Active topics: evaluation (14), llm.efficiency (13), llm (11), efficiency (10), vision (4).
 
 ## Topics
 
-- [Language Models](/topics/llm/index.md): 11 papers. Pretraining, fine-tuning, alignment and prompting of language models.
-- [Efficient LLMs](/topics/llm.efficiency/index.md): 13 papers. Quantization, pruning, distillation, low-rank adaptation and serving.
-- [Reasoning & Agents](/topics/llm.reasoning/index.md): 2 papers. Reasoning, tool use, planning and agentic LLM systems.
-- [Alignment & Safety](/topics/llm.alignment/index.md): 2 papers. RLHF, DPO, evaluation, red-teaming and safety of LLMs.
-- [Generative Models](/topics/generative/index.md): 2 papers. Diffusion, autoregressive and other generative modelling.
-- [Computer Vision](/topics/vision/index.md): 4 papers. Recognition, detection, segmentation, video and 3D vision.
-- [Multimodal](/topics/multimodal/index.md): 1 papers. Vision-language, audio-language and embodied multimodal models.
-- [Reinforcement Learning](/topics/rl/index.md): 1 papers. RL algorithms, bandits, control and decision making.
-- [Retrieval & RAG](/topics/retrieval/index.md): 4 papers. Search, embeddings, retrieval-augmented generation and knowledge access.
-- [Systems & Efficiency](/topics/efficiency/index.md): 10 papers. Training/inference systems, hardware, kernels and scaling.
-- [Evaluation & Benchmarks](/topics/evaluation/index.md): 14 papers. Benchmarks, metrics, robustness and empirical analysis.
-- [Theory](/topics/theory/index.md): 2 papers. Optimization, generalization and statistical learning theory.
+- [Language Models](/research-forge-core-site/topics/llm/index.md): 11 papers. Pretraining, fine-tuning, alignment and prompting of language models.
+- [Efficient LLMs](/research-forge-core-site/topics/llm.efficiency/index.md): 13 papers. Quantization, pruning, distillation, low-rank adaptation and serving.
+- [Reasoning & Agents](/research-forge-core-site/topics/llm.reasoning/index.md): 2 papers. Reasoning, tool use, planning and agentic LLM systems.
+- [Alignment & Safety](/research-forge-core-site/topics/llm.alignment/index.md): 2 papers. RLHF, DPO, evaluation, red-teaming and safety of LLMs.
+- [Generative Models](/research-forge-core-site/topics/generative/index.md): 2 papers. Diffusion, autoregressive and other generative modelling.
+- [Computer Vision](/research-forge-core-site/topics/vision/index.md): 4 papers. Recognition, detection, segmentation, video and 3D vision.
+- [Multimodal](/research-forge-core-site/topics/multimodal/index.md): 1 papers. Vision-language, audio-language and embodied multimodal models.
+- [Reinforcement Learning](/research-forge-core-site/topics/rl/index.md): 1 papers. RL algorithms, bandits, control and decision making.
+- [Retrieval & RAG](/research-forge-core-site/topics/retrieval/index.md): 4 papers. Search, embeddings, retrieval-augmented generation and knowledge access.
+- [Systems & Efficiency](/research-forge-core-site/topics/efficiency/index.md): 10 papers. Training/inference systems, hardware, kernels and scaling.
+- [Evaluation & Benchmarks](/research-forge-core-site/topics/evaluation/index.md): 14 papers. Benchmarks, metrics, robustness and empirical analysis.
+- [Theory](/research-forge-core-site/topics/theory/index.md): 2 papers. Optimization, generalization and statistical learning theory.
 
 ## Top papers
 
-- [Llama 2: Open Foundation and Fine-Tuned Chat Models](/papers/2307-09288/index.md) — score 0.336, 19579 citations
-- [LoRA: Low-Rank Adaptation of Large Language Models](/papers/2106-09685/index.md) — score 0.258, 0 citations
-- [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](/papers/2010-11929/index.md) — score 0.211, 0 citations
-- [Denoising Diffusion Probabilistic Models](/papers/2006-11239/index.md) — score 0.207, 0 citations
-- [Efficient Memory Management for Large Language Model Serving with PagedAttention](/papers/2309-06180/index.md) — score 0.166, 0 citations
+- [Llama 2: Open Foundation and Fine-Tuned Chat Models](/research-forge-core-site/papers/2307-09288/index.md) — score 0.336, 19579 citations
+- [LoRA: Low-Rank Adaptation of Large Language Models](/research-forge-core-site/papers/2106-09685/index.md) — score 0.258, 0 citations
+- [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](/research-forge-core-site/papers/2010-11929/index.md) — score 0.211, 0 citations
+- [Denoising Diffusion Probabilistic Models](/research-forge-core-site/papers/2006-11239/index.md) — score 0.207, 0 citations
+- [Efficient Memory Management for Large Language Model Serving with PagedAttention](/research-forge-core-site/papers/2309-06180/index.md) — score 0.166, 0 citations
 
 ## Prototypes
 
-- [LoRA: Low-Rank Adaptation of Large Language Models](/prototypes/2106-09685/index.md): template `generic_scaffold`, status not_attempted
-- [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](/prototypes/2010-11929/index.md): template `generic_scaffold`, status not_attempted
+- [LoRA: Low-Rank Adaptation of Large Language Models](/research-forge-core-site/prototypes/2106-09685/index.md): template `generic_scaffold`, status not_attempted
+- [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](/research-forge-core-site/prototypes/2010-11929/index.md): template `generic_scaffold`, status not_attempted
 
 ## Pages
 
-- [Papers](/papers/index.md)
-- [Topics](/topics/index.md)
-- [Radar](/radar/index.md)
-- [Prototypes](/prototypes/index.md)
-- [Library](/library/index.md)
-- [Weekly Letter](/issues/index.md)
-- [About](/about/index.md)
+- [Papers](/research-forge-core-site/research-forge-core-site/papers/index.md)
+- [Topics](/research-forge-core-site/research-forge-core-site/topics/index.md)
+- [Radar](/research-forge-core-site/research-forge-core-site/radar/index.md)
+- [Prototypes](/research-forge-core-site/research-forge-core-site/prototypes/index.md)
+- [Library](/research-forge-core-site/research-forge-core-site/library/index.md)
+- [Weekly Letter](/research-forge-core-site/research-forge-core-site/issues/index.md)
+- [About](/research-forge-core-site/research-forge-core-site/about/index.md)
 
 ## Data
 
-- [API index](/api/v1/index.json)
-- [Papers JSON](/api/v1/papers.json)
-- [Topics JSON](/api/v1/topics.json)
-- [Prototypes JSON](/api/v1/prototypes.json)
-- [Search index](/api/v1/search.json)
-- [RSS](/feed.xml)
-- [Sitemap](/sitemap.xml)
+- [API index](/research-forge-core-site/research-forge-core-site/api/v1/index.json)
+- [Papers JSON](/research-forge-core-site/research-forge-core-site/api/v1/papers.json)
+- [Topics JSON](/research-forge-core-site/research-forge-core-site/api/v1/topics.json)
+- [Prototypes JSON](/research-forge-core-site/research-forge-core-site/api/v1/prototypes.json)
+- [Search index](/research-forge-core-site/research-forge-core-site/api/v1/search.json)
+- [RSS](/research-forge-core-site/research-forge-core-site/feed.xml)
+- [Sitemap](/research-forge-core-site/research-forge-core-site/sitemap.xml)
