@@ -1,0 +1,179 @@
+{
+  "domain": "ai-research",
+  "library": {
+    "datasets": [
+      {
+        "name": "GLUE",
+        "count": 2
+      },
+      {
+        "name": "ImageNet",
+        "count": 2
+      },
+      {
+        "name": "CIFAR-10",
+        "count": 1
+      },
+      {
+        "name": "CIFAR-100",
+        "count": 1
+      },
+      {
+        "name": "CIFAR10",
+        "count": 1
+      },
+      {
+        "name": "GSM8K",
+        "count": 1
+      },
+      {
+        "name": "MATH",
+        "count": 1
+      },
+      {
+        "name": "MMLU",
+        "count": 1
+      },
+      {
+        "name": "MNIST",
+        "count": 1
+      },
+      {
+        "name": "SQuAD",
+        "count": 1
+      }
+    ],
+    "tools": [
+      "python",
+      "numpy",
+      "pytest",
+      "jupyter"
+    ],
+    "sources": {
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.CV",
+        "stat.ML"
+      ],
+      "arxiv_query": "cat:cs.LG OR cat:cs.AI OR cat:cs.CL OR cat:cs.CV OR cat:stat.ML",
+      "openalex": false,
+      "semantic_scholar": true,
+      "crossref": true,
+      "biorxiv": false,
+      "ntrs": false,
+      "metadata_sources": [],
+      "max_results_per_run": 200,
+      "lookback_days": 14
+    },
+    "metadata_sources": [],
+    "eval": {
+      "metrics": {
+        "n_cases": 12,
+        "schema_valid_rate": 1.0,
+        "claim_support_rate": 0.939,
+        "mean_unsupported_flags": 0.5,
+        "key_number_precision": 0.86,
+        "mean_confidence": 0.912,
+        "fields_present_rate": 1.0
+      },
+      "rows": [
+        {
+          "paper_id": "1706.03762",
+          "confidence": 0.95,
+          "unsupported": 0,
+          "key_numbers": 5,
+          "expected_fields_present": true
+        },
+        {
+          "paper_id": "1810.04805",
+          "confidence": 0.95,
+          "unsupported": 0,
+          "key_numbers": 6,
+          "expected_fields_present": true
+        },
+        {
+          "paper_id": "2005.14165",
+          "confidence": 0.908,
+          "unsupported": 1,
+          "key_numbers": 2,
+          "expected_fields_present": true
+        },
+        {
+          "paper_id": "2005.11401",
+          "confidence": 0.708,
+          "unsupported": 1,
+          "key_numbers": 0,
+          "expected_fields_present": true
+        },
+        {
+          "paper_id": "2006.11239",
+          "confidence": 0.949,
+          "unsupported": 0,
+          "key_numbers": 3,
+          "expected_fields_present": true
+        },
+        {
+          "paper_id": "2106.09685",
+          "confidence": 0.908,
+          "unsupported": 1,
+          "key_numbers": 5,
+          "expected_fields_present": true
+        },
+        {
+          "paper_id": "2203.15556",
+          "confidence": 0.908,
+          "unsupported": 1,
+          "key_numbers": 6,
+          "expected_fields_present": true
+        },
+        {
+          "paper_id": "2201.11903",
+          "confidence": 0.867,
+          "unsupported": 2,
+          "key_numbers": 1,
+          "expected_fields_present": true
+        },
+        {
+          "paper_id": "1506.02626",
+          "confidence": 0.95,
+          "unsupported": 0,
+          "key_numbers": 6,
+          "expected_fields_present": true
+        },
+        {
+          "paper_id": "2205.14135",
+          "confidence": 0.95,
+          "unsupported": 0,
+          "key_numbers": 6,
+          "expected_fields_present": true
+        },
+        {
+          "paper_id": "2208.07339",
+          "confidence": 0.95,
+          "unsupported": 0,
+          "key_numbers": 6,
+          "expected_fields_present": true
+        },
+        {
+          "paper_id": "2210.17323",
+          "confidence": 0.95,
+          "unsupported": 0,
+          "key_numbers": 4,
+          "expected_fields_present": true
+        }
+      ],
+      "model": "mock-summarizer-v1"
+    },
+    "method_families": [
+      "attention",
+      "quantization",
+      "lora",
+      "diffusion_sampler",
+      "pruning",
+      "distillation",
+      "retrieval"
+    ]
+  }
+}

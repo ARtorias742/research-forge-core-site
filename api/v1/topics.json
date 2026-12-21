@@ -1,0 +1,167 @@
+{
+  "domain": "ai-research",
+  "topics": [
+    {
+      "id": "llm",
+      "name": "Language Models",
+      "description": "Pretraining, fine-tuning, alignment and prompting of language models.",
+      "count": 11,
+      "paper_ids": [
+        "2005.11401",
+        "2005.14165",
+        "2106.09685",
+        "2201.11903",
+        "2203.15556",
+        "2208.07339",
+        "2302.13971",
+        "2303.08774",
+        "2305.14314",
+        "2307.09288",
+        "2309.06180"
+      ]
+    },
+    {
+      "id": "llm.efficiency",
+      "name": "Efficient LLMs",
+      "description": "Quantization, pruning, distillation, low-rank adaptation and serving.",
+      "count": 13,
+      "paper_ids": [
+        "1503.02531",
+        "1506.02626",
+        "1810.04805",
+        "1910.10683",
+        "2005.11401",
+        "2006.11239",
+        "2106.09685",
+        "2203.15556",
+        "2205.14135",
+        "2208.07339",
+        "2210.17323",
+        "2305.14314",
+        "2309.06180"
+      ]
+    },
+    {
+      "id": "llm.reasoning",
+      "name": "Reasoning & Agents",
+      "description": "Reasoning, tool use, planning and agentic LLM systems.",
+      "count": 2,
+      "paper_ids": [
+        "2005.14165",
+        "2201.11903"
+      ]
+    },
+    {
+      "id": "llm.alignment",
+      "name": "Alignment & Safety",
+      "description": "RLHF, DPO, evaluation, red-teaming and safety of LLMs.",
+      "count": 2,
+      "paper_ids": [
+        "2303.08774",
+        "2307.09288"
+      ]
+    },
+    {
+      "id": "generative",
+      "name": "Generative Models",
+      "description": "Diffusion, autoregressive and other generative modelling.",
+      "count": 2,
+      "paper_ids": [
+        "2006.11239",
+        "2210.17323"
+      ]
+    },
+    {
+      "id": "vision",
+      "name": "Computer Vision",
+      "description": "Recognition, detection, segmentation, video and 3D vision.",
+      "count": 4,
+      "paper_ids": [
+        "1506.02626",
+        "1706.03762",
+        "1910.10683",
+        "2010.11929"
+      ]
+    },
+    {
+      "id": "multimodal",
+      "name": "Multimodal",
+      "description": "Vision-language, audio-language and embodied multimodal models.",
+      "count": 1,
+      "paper_ids": [
+        "2303.08774"
+      ]
+    },
+    {
+      "id": "rl",
+      "name": "Reinforcement Learning",
+      "description": "RL algorithms, bandits, control and decision making.",
+      "count": 1,
+      "paper_ids": [
+        "1910.10683"
+      ]
+    },
+    {
+      "id": "retrieval",
+      "name": "Retrieval & RAG",
+      "description": "Search, embeddings, retrieval-augmented generation and knowledge access.",
+      "count": 4,
+      "paper_ids": [
+        "1503.02531",
+        "1506.02626",
+        "2005.11401",
+        "2210.17323"
+      ]
+    },
+    {
+      "id": "efficiency",
+      "name": "Systems & Efficiency",
+      "description": "Training/inference systems, hardware, kernels and scaling.",
+      "count": 10,
+      "paper_ids": [
+        "1506.02626",
+        "1706.03762",
+        "2005.14165",
+        "2106.09685",
+        "2203.15556",
+        "2205.14135",
+        "2208.07339",
+        "2210.17323",
+        "2305.14314",
+        "2309.06180"
+      ]
+    },
+    {
+      "id": "evaluation",
+      "name": "Evaluation & Benchmarks",
+      "description": "Benchmarks, metrics, robustness and empirical analysis.",
+      "count": 14,
+      "paper_ids": [
+        "1810.04805",
+        "1910.10683",
+        "2005.11401",
+        "2005.14165",
+        "2006.11239",
+        "2010.11929",
+        "2106.09685",
+        "2201.11903",
+        "2203.15556",
+        "2208.07339",
+        "2302.13971",
+        "2305.14314",
+        "2307.09288",
+        "2309.06180"
+      ]
+    },
+    {
+      "id": "theory",
+      "name": "Theory",
+      "description": "Optimization, generalization and statistical learning theory.",
+      "count": 2,
+      "paper_ids": [
+        "2006.11239",
+        "2303.08774"
+      ]
+    }
+  ]
+}

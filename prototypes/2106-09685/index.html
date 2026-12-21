@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LoRA: Low-Rank Adaptation of Large Language Models · Research Forge — AI</title>
+  <meta name="description" content="Machine learning and artificial intelligence research: large language models, generative models, efficient inference and training, multimodal systems, reinforcement learning, retrieval, and evaluation.">
+  <link rel="canonical" href="/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="describedby" href="/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
+  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/feed.xml">
+  <link rel="alternate" type="text/markdown" href="/prototypes/2106-09685/index.md" title="This page as Markdown">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="w barin">
+    <a class="brand" href="/"><img class="mark" src="/assets/mark.svg" alt="" width="26" height="26"><span>Research Forge — AI</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="/papers/">Papers</a><a href="/topics/">Topics</a><a href="/radar/">Radar</a><a href="/prototypes/">Prototypes</a><a href="/library/">Library</a><a href="/issues/">Weekly Letter</a><a href="/about/">About</a>
+    </nav>
+    <div class="bar-actions">
+      <a class="pill" href="/llms.txt" title="Site index for AI agents">llms.txt</a>
+      <a class="pill" href="/api/v1/index.json" title="JSON API">API</a>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<section class="mast w tight">
+  <nav class="crumbs"><a href="/">Home</a> / <a href="/prototypes/">Prototypes</a> / 2106-09685</nav>
+  <div class="kicker">Template <code>generic_scaffold</code></div>
+  <h1>LoRA: Low-Rank Adaptation of Large Language Models</h1>
+  <div class="mast-meta">
+    <span>Status <b><span class="status st-not_attempted">not_attempted</span></b></span>
+    <span>Difficulty <b>2/5</b></span>
+    <span>Potential <b>5/5</b></span>
+  </div>
+  <div class="actions">
+    <a class="btn pri" href="/papers/2106-09685/">Paper page →</a>
+    <a class="btn" href="/prototypes/2106-09685/index.md">Markdown twin</a>
+  </div>
+</section>
+<section class="w prose">
+  <div class="warnbox">This prototype is an educational / toy-scale reproduction. Read <code>REPRODUCTION_REPORT.md</code> below before relying on any number. Reports are generated from <code>reproduction_report.json</code> and pass automated honesty checks before publication.</div>
+  <h2>README</h2>
+  <pre class="md"># LoRA: Low-Rank Adaptation of Large Language Models
+
+- Paper: [2106.09685](https://arxiv.org/abs/2106.09685v2)
+- Prototype status: **scaffold only — no reproduction attempted**
+
+## What
+
+This folder is a generic scaffold for a paper that did not match a domain
+prototype template. It contains no implementation of the paper&#39;s method.
+
+## Why
+
+The pipeline only generates runnable implementations for configured prototype
+templates. Rather than fabricate a reproduction, it records that none was built.
+
+## Assumptions
+
+- No domain prototype template matched this paper.
+- No implementation or reproduction was attempted.
+
+
+## Notices
+
+
+
+## How
+
+```bash
+PYTHONPATH=src python -m pytest tests -q
+python benchmark.py --out results/measurements.json
+```
+
+See `REPRODUCTION_REPORT.md` for the honest verdict (expected: NOT ATTEMPTED).
+</pre>
+  <h2 id="reproduction-report">Reproduction Report</h2>
+  <pre class="md"># Reproduction Report: LoRA: Low-Rank Adaptation of Large Language Models
+
+## 0. Summary
+
+Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.
+
+## 1. Metadata
+
+- Paper id: 2106.09685
+- URL: https://arxiv.org/abs/2106.09685v2
+- Version/date: 2021-10-16
+- Report date: 2026-12-21T07:00:37.542608+00:00
+- Prototype commit: c3e9912
+- Generator: research-forge-reproduction/1.0
+- Report JSON: reproduction_report.json (report_version 1.0)
+
+## 2. Scope
+
+Claims in scope and out of scope (see table in section 3). &quot;Reproduction&quot; here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.
+
+- C1 [OUT OF SCOPE] reported value (B): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).
+- C4 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).
+- C5 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).
+
+## 3. Results vs Paper
+
+| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |
+|---|---|---|---|---|---|---|---|
+| C1 | reported value (B) | [PAPER] 175 (https://arxiv.org/abs/2106.09685v2) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |
+| C4 | reported value | [PAPER] 10 (https://arxiv.org/abs/2106.09685v2) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |
+| C5 | reported value | [PAPER] 000 (https://arxiv.org/abs/2106.09685v2) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |
+
+No figure is generated for a claim with no measured value.
+
+## 4. Verification Tests
+
+| Test | What it checks | Result | Command |
+|---|---|---|---|
+| pytest_suite | Generated unit/property tests | PASS | PYTHONPATH=src python -m pytest tests -q |
+
+## 5. Implementation Fidelity
+
+| Item | Status | Note |
+|---|---|---|
+| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |
+| Official reference code | Not compared | No reference code was executed in this run |
+
+## 6. Deviations Log
+
+- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.
+
+## 7. Failure &amp; Discrepancy Analysis
+
+- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.
+
+## 8. Experimental Environment
+
+- OS: Linux 7.0.0-1013-oracle
+- Python: 3.12.3
+- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4
+- Hardware: x86_64; CPUs=2
+- Seeds: [0]
+- Total runtime: 0.363 s; approximate cost: $0.00
+
+## 9. How to Reproduce
+
+```bash
+cd prototypes/2106-09685
+PYTHONPATH=src python -m pytest tests -q
+PYTHONPATH=src python benchmark.py --out results/measurements.json
+```
+
+Commands were verified by execution.
+
+## 10. Limitations &amp; Threats to Validity
+
+- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.
+- The paper&#39;s full datasets, compute budget and proprietary details were not available.
+- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.
+
+## 11. Application Notes
+
+- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.
+- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.
+
+## 12. Provenance &amp; Audit Trail
+
+- prototype_path=prototypes/2106-09685
+- code_commit=c3e9912
+- generated_by=research-forge reproduction auditor
+- llm_provider=mock (no cost)
+- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.
+- Missing input: Official reference code was not executed.
+</pre>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="w footin">
+    <div>
+      <strong>Research Forge — AI</strong>
+      <p>Machine learning and artificial intelligence research: large language models, generative models, efficient inference and training, multimodal systems, reinforcement learning, retrieval, and evaluation.</p>
+      <p class="muted">Week 2025-W03 · 20 papers · 12 topics · 2 prototypes · 5 repos</p>
+    </div>
+    <div class="footlinks">
+      <a href="/papers/">Papers</a><a href="/topics/">Topics</a><a href="/radar/">Radar</a>
+      <a href="/prototypes/">Prototypes</a><a href="/library/">Library</a><a href="/issues/">Weekly Letter</a>
+      <a href="/llms.txt">llms.txt</a><a href="/api/v1/index.json">API</a><a href="/feed.xml">RSS</a>
+    </div>
+  </div>
+  <div class="w fineprint">Metadata and abstracts are stored with links to originals; no PDFs are redistributed. Summaries are original pipeline wording. Generated by research-forge.</div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
