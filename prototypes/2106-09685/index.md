@@ -42,6 +42,94 @@ python benchmark.py --out results/measurements.json
 See `REPRODUCTION_REPORT.md` for the honest verdict (expected: NOT ATTEMPTED).
 
 
+## Implementation — `src/method.py`
+
+```python
+"""Generic scaffold for LoRA: Low-Rank Adaptation of Large Language Models.
+
+No domain prototype template matched this paper, so this file intentionally does
+NOT implement or claim to reproduce the paper's method. It is a starting point
+for a human engineer.
+"""
+
+from __future__ import annotations
+
+PAPER_ID = "2106.09685"
+PAPER_URL = "https://arxiv.org/abs/2106.09685v2"
+
+
+def status() -> dict[str, str]:
+    return {
+        "paper_id": PAPER_ID,
+        "paper_url": PAPER_URL,
+        "state": "not_reproduced",
+        "note": "No matching domain prototype template; scaffold only.",
+    }
+
+```
+
+## Verification tests — `tests/test_method.py`
+
+```python
+"""Scaffold tests: only verify that the placeholder is honest about not reproducing."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+
+import method  # noqa: E402
+
+
+def test_scaffold_reports_not_reproduced():
+    """Scaffold must not claim reproduction."""
+    st = method.status()
+    assert st["state"] == "not_reproduced"
+    assert st["paper_id"] == "2106.09685"
+
+```
+
+## Benchmark — `benchmark.py`
+
+```python
+"""Scaffold benchmark: emits no measurements (nothing was reproduced)."""
+
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--seeds", type=int, default=1)
+    ap.add_argument("--out", default="results/measurements.json")
+    args = ap.parse_args()
+    out = Path(args.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(
+        json.dumps(
+            {
+                "deterministic": True,
+                "seeds": list(range(args.seeds)),
+                "measurements": {},
+                "properties": [],
+                "note": "No template matched; no measurements were produced.",
+            },
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+
+
+if __name__ == "__main__":
+    main()
+
+```
+
 ## Reproduction Report
 
 # Reproduction Report: LoRA: Low-Rank Adaptation of Large Language Models
@@ -55,8 +143,8 @@ Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be meas
 - Paper id: 2106.09685
 - URL: https://arxiv.org/abs/2106.09685v2
 - Version/date: 2021-10-16
-- Report date: 2026-12-21T09:02:22.058412+00:00
-- Prototype commit: fec3fbb
+- Report date: 2026-12-21T09:13:29.981697+00:00
+- Prototype commit: ff8fa30
 - Generator: research-forge-reproduction/1.0
 - Report JSON: reproduction_report.json (report_version 1.0)
 
@@ -106,7 +194,7 @@ No figure is generated for a claim with no measured value.
 - Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4
 - Hardware: x86_64; CPUs=2
 - Seeds: [0]
-- Total runtime: 0.346 s; approximate cost: $0.00
+- Total runtime: 0.344 s; approximate cost: $0.00
 
 ## 9. How to Reproduce
 
@@ -132,7 +220,7 @@ Commands were verified by execution.
 ## 12. Provenance & Audit Trail
 
 - prototype_path=prototypes/2106-09685
-- code_commit=fec3fbb
+- code_commit=ff8fa30
 - generated_by=research-forge reproduction auditor
 - llm_provider=mock (no cost)
 - Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.

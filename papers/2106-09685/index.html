@@ -110,6 +110,106 @@
       
 
       
+      <h2 id="implementation">Implementation</h2>
+      <p style="font-size:14.5px;color:var(--muted)">A runnable, property-tested prototype was generated for this paper by the pipeline. Source code, tests, benchmark and the audited reproduction report are shown below and on the prototype page.</p>
+      <div class="impl-meta">
+        <span class="tag">generic_scaffold</span>
+        <span class="status st-not_attempted">not_attempted</span>
+        <span class="chip">1 verification tests</span><span class="chip">verdict: NOT ATTEMPTED</span>
+      </div>
+      
+      <details class="codebox" open>
+        <summary><span>Core implementation · <code>src/method.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>&quot;&quot;&quot;Generic scaffold for LoRA: Low-Rank Adaptation of Large Language Models.
+
+No domain prototype template matched this paper, so this file intentionally does
+NOT implement or claim to reproduce the paper&#39;s method. It is a starting point
+for a human engineer.
+&quot;&quot;&quot;
+
+from __future__ import annotations
+
+PAPER_ID = &quot;2106.09685&quot;
+PAPER_URL = &quot;https://arxiv.org/abs/2106.09685v2&quot;
+
+
+def status() -&gt; dict[str, str]:
+    return {
+        &quot;paper_id&quot;: PAPER_ID,
+        &quot;paper_url&quot;: PAPER_URL,
+        &quot;state&quot;: &quot;not_reproduced&quot;,
+        &quot;note&quot;: &quot;No matching domain prototype template; scaffold only.&quot;,
+    }
+</code></pre>
+      </details>
+      
+      
+      <details class="codebox">
+        <summary><span>Verification tests · <code>tests/test_method.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>&quot;&quot;&quot;Scaffold tests: only verify that the placeholder is honest about not reproducing.&quot;&quot;&quot;
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / &quot;src&quot;))
+
+import method  # noqa: E402
+
+
+def test_scaffold_reports_not_reproduced():
+    &quot;&quot;&quot;Scaffold must not claim reproduction.&quot;&quot;&quot;
+    st = method.status()
+    assert st[&quot;state&quot;] == &quot;not_reproduced&quot;
+    assert st[&quot;paper_id&quot;] == &quot;2106.09685&quot;
+</code></pre>
+      </details>
+      
+      
+      <details class="codebox">
+        <summary><span>Benchmark · <code>benchmark.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>&quot;&quot;&quot;Scaffold benchmark: emits no measurements (nothing was reproduced).&quot;&quot;&quot;
+
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+
+
+def main() -&gt; None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument(&quot;--seeds&quot;, type=int, default=1)
+    ap.add_argument(&quot;--out&quot;, default=&quot;results/measurements.json&quot;)
+    args = ap.parse_args()
+    out = Path(args.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(
+        json.dumps(
+            {
+                &quot;deterministic&quot;: True,
+                &quot;seeds&quot;: list(range(args.seeds)),
+                &quot;measurements&quot;: {},
+                &quot;properties&quot;: [],
+                &quot;note&quot;: &quot;No template matched; no measurements were produced.&quot;,
+            },
+            indent=2,
+        ),
+        encoding=&quot;utf-8&quot;,
+    )
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+      </details>
+      
+      <div class="runrow"><strong>Run it</strong><code>cd 2106-09685 &amp;&amp; PYTHONPATH=src python -m pytest tests -q &amp;&amp; PYTHONPATH=src python benchmark.py --out results/measurements.json</code></div>
+      <p><a class="btn pri" href="/prototypes/2106-09685/">Open full prototype &amp; reproduction report →</a></p>
+      
+
+      
       
       <h2>Buildability analysis</h2>
       <div class="ratings">

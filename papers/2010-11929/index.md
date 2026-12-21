@@ -37,8 +37,32 @@ While the Transformer architecture has become the de-facto standard for natural 
 - Inputs: paper abstract and metadata; dataset: CIFAR-10; dataset: CIFAR-100; dataset: ImageNet
 - Outputs: measured properties / benchmark results; REPRODUCTION_REPORT.md
 
-## Prototype
+## Implementation
 
 - Status: **not_attempted** · Template: `generic_scaffold`
-- [Prototype page](/research-forge-core-site/prototypes/2010-11929/index.md)
+- Files: `README.md`, `benchmark.py`, `demo.ipynb`, `requirements.txt`, `src/method.py`, `tests/test_method.py`
+- [Prototype & source code](/research-forge-core-site/prototypes/2010-11929/index.md)
 - [REPRODUCTION_REPORT.md](/research-forge-core-site/prototypes/2010-11929/index.md#reproduction-report)
+
+```python
+"""Generic scaffold for An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale.
+
+No domain prototype template matched this paper, so this file intentionally does
+NOT implement or claim to reproduce the paper's method. It is a starting point
+for a human engineer.
+"""
+
+from __future__ import annotations
+
+PAPER_ID = "2010.11929"
+PAPER_URL = "https://arxiv.org/abs/2010.11929v2"
+
+
+def status() -> dict[str, str]:
+    return {
+        "paper_id": PAPER_ID,
+        "paper_url": PAPER_URL,
+        "state": "not_reproduced",
+        "note": "No matching domain prototype template; scaffold only.",
+    }
+```
